@@ -1,6 +1,6 @@
 _To get an overall intuition regarding code quality, security measures, et cetera the project is connected to the sonarcloud, for providing red-hot metrics. Other than that Travis CI is used for the automated build, which is also a metric, regarding the possible binary outcome: build passed or build failed._
 
-Travis CI build status:
+<h3>Travis CI build status:</h3>
 <br/>
 [![Build Status](https://travis-ci.org/lfko/languaid.svg?branch=master)](https://travis-ci.org/lfko/languaid)
 <br/>
