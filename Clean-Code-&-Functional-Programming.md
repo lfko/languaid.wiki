@@ -1,0 +1,1 @@
+_Some remarks on clean coding and the exemplary use of functional programming!_
