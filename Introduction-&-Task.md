@@ -10,7 +10,7 @@ B) Make sure each Person has applied the following topics on the code which have
     Build Management with any Build System as Ant, Maven, Gradle, etc.
     Continous Delivery (show me your pipeline in e.g. Jenkins and Travis-CI)
     DSL (Create a small DSL Demo example snippet in your code even if it does not contribute to your project)
-    Functional Programming (prove that you have covered all functional definitions in your code as
+    Functional Programming -> _will be done via Haskell_
         only final data structures
         (mostly) side effect free functions
         the use of higher order functions
