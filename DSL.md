@@ -1,3 +1,3 @@
 ### internal DSL ###
-JSON for defining language-specific rules
-### external DSL ###
+As an internal DSL a JSON-like structure is used, which describes specific grammatical rules regarding the turkish language, e.g. word or suffix order, vowels, vowel harmonization (which vowel can follow on another), ...
+These rules are used dynamically during the construction and deconstruction part of the application. If a user wishes to construct a verb with specific parameters like tense=past and person=2 then via RuleLoader()-class these parameters are resolved using the rules.json.
