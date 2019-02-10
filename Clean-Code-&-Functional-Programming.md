@@ -16,5 +16,4 @@ The code for deconstructing a word ('Lemmatisierung') is implemented in a more g
 https://clean-code-developer.de/die-tugenden/
 
 ### Functional programming ###
-_(there will be a separate part for this, where I implement a toy example in Haskell)_
-There are no finals in python!
+https://github.com/lfko/haskell/blob/master/hello-haskell.hs -> _ For some simple hacks made in Haskell. I'm quite hooked with this functional programming language and I hope to somewhat master it sometime_
