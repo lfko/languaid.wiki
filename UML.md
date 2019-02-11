@@ -1,5 +1,5 @@
 * A package and a (verbose) class diagram of the application can be found in the .uml folder
-* They were generated using `pyreverse` (part of `pylint`)
+* They were generated using `pyreverse` (part of `pylint`): `pyreverse -ASmy -k -o png -p languaid .`
 
 ![](https://github.com/lfko/languaid/blob/master/.uml/use_cases_diagram.png)
 The basic use cases of the application:
