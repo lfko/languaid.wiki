@@ -7,6 +7,7 @@
 ### package diagram ###
 ![](https://github.com/lfko/languaid/blob/master/.uml/packages_languaid.png)
 
+### use case diagram ###
 ![](https://github.com/lfko/languaid/blob/master/.uml/use_cases_diagram.png)
 The basic use cases of the application:
 * Check Noun: Check, whether a given noun is valid respectively segment it's parts
